@@ -1,5 +1,7 @@
 # Corpus HAS — Recommandations de bonne pratique
 
+> **Liste remplacée.** Le corpus de référence de l'agent HAS est [`bayesimpact/has-dataset`](https://github.com/bayesimpact/has-dataset) : la liste y est reconstruite depuis les métadonnées open data de la HAS, avec les documents en Markdown et les scripts qui les produisent. Cette liste de l'été 2026 n'est plus mise à jour : elle ne gardait que les PDF intitulés « Recommandations » ou « Argumentaire », si bien qu'il y manquait une centaine de recommandations publiées en fiche mémo, synthèse ou RBPP, et, pour près de deux cents recommandations, le texte même de la recommandation. Elle reste ici pour le pipeline d'extraction Q/R qui s'en sert.
+
 Ce fichier référence les documents sources du corpus, avec leurs liens de téléchargement officiels, plutôt que de committer les PDF binaires directement dans le repo.
 
 ## Contenu
